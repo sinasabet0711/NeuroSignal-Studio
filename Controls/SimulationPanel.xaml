@@ -1,0 +1,161 @@
+﻿<UserControl x:Class="NeuroSignal_Studio.Controls.SimulationPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border
+        Background="#2D2D30"
+        CornerRadius="10"
+        Padding="15">
+
+        <ScrollViewer>
+
+            <StackPanel>
+
+                <TextBlock
+                    Text="SIMULATION"
+                    FontSize="22"
+                    FontWeight="Bold"
+                    Foreground="White"
+                    Margin="0,0,0,20"/>
+
+                <!-- Source -->
+
+                <TextBlock
+                    Text="Signal Source"
+                    Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,15">
+
+                    <ComboBoxItem>ESP32 Live</ComboBoxItem>
+
+                    <ComboBoxItem IsSelected="True">
+                        Simulation
+                    </ComboBoxItem>
+
+                    <ComboBoxItem>Playback</ComboBoxItem>
+
+                </ComboBox>
+
+                <!-- Simulation Type -->
+
+                <TextBlock
+                    Text="Simulation Type"
+                    Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,20">
+
+                    <ComboBoxItem>MER Noise</ComboBoxItem>
+
+                    <ComboBoxItem>Spike Train</ComboBoxItem>
+
+                    <ComboBoxItem>STN Pattern</ComboBoxItem>
+
+                    <ComboBoxItem>GPi Pattern</ComboBoxItem>
+
+                    <ComboBoxItem>White Noise</ComboBoxItem>
+
+                    <ComboBoxItem>Pink Noise</ComboBoxItem>
+
+                    <ComboBoxItem>Sine Wave</ComboBoxItem>
+
+                </ComboBox>
+
+                <!-- Amplitude -->
+
+                <TextBlock
+                    Text="Amplitude"
+                    Foreground="White"/>
+
+                <Slider
+                    Minimum="0"
+                    Maximum="500"
+                    Value="{Binding Amplitude}"
+                    Margin="0,5,0,20"/>
+
+                <!-- Noise -->
+
+                <TextBlock
+                    Text="Noise"
+                    Foreground="White"/>
+
+                <Slider
+                    Minimum="0"
+                    Maximum="100"
+                    Value="{Binding Noise}"
+                    Margin="0,5,0,20"/>
+
+                <!-- Frequency -->
+
+                <TextBlock
+                    Text="Frequency"
+                    Foreground="White"/>
+
+                <Slider
+                    Minimum="1"
+                    Maximum="100"
+                    Value="{Binding Frequency}"
+                    Margin="0,5,0,20"/>
+
+                <!-- Spike -->
+
+                <TextBlock
+                    Text="Spike Rate"
+                    Foreground="White"/>
+
+                <Slider
+                    Minimum="0"
+                    Maximum="100"
+                    Value="{Binding SpikeRate}"
+                    Margin="0,5,0,20"/>
+
+                <Separator Margin="0,15"/>
+
+                <!-- AUDIO -->
+
+                <TextBlock
+                    Text="AUDIO"
+                    FontWeight="Bold"
+                    FontSize="18"
+                    Foreground="White"/>
+
+                <CheckBox
+                    Margin="0,15,0,15"
+                    IsChecked="{Binding AudioEnabled}"
+                    Content="Enable Audio"
+                    Foreground="White"/>
+
+                <TextBlock
+                    Text="Volume"
+                    Foreground="White"/>
+
+                <Slider
+                    Minimum="0"
+                    Maximum="100"
+                    Value="{Binding Volume}"
+                    Margin="0,5,0,20"/>
+
+                <Separator Margin="0,15"/>
+
+                <Button
+                    Height="40"
+                    Margin="0,10"
+                    Background="#00C853"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Content="START SIMULATION"/>
+
+                <Button
+                    Height="40"
+                    Margin="0,5"
+                    Background="#E53935"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Content="STOP SIMULATION"/>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+    </Border>
+
+</UserControl>

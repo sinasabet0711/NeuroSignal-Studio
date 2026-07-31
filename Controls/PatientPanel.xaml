@@ -1,0 +1,172 @@
+﻿<UserControl x:Class="NeuroSignal_Studio.Controls.PatientPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border
+        Background="#2D2D30"
+        CornerRadius="10"
+        Padding="15">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+            <StackPanel>
+
+                <TextBlock
+                    Text="PATIENT INFORMATION"
+                    FontSize="22"
+                    FontWeight="Bold"
+                    Foreground="White"
+                    Margin="0,0,0,20"/>
+
+                <TextBlock Text="Patient Name"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"
+                         Text="{Binding PatientName}"/>
+
+                <TextBlock Text="Patient ID"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"/>
+
+                <TextBlock Text="Age"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"/>
+
+                <TextBlock Text="Diagnosis"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"/>
+
+                <TextBlock Text="Target"
+                           Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,12">
+
+                    <ComboBoxItem>STN</ComboBoxItem>
+
+                    <ComboBoxItem>GPi</ComboBoxItem>
+
+                    <ComboBoxItem>VIM</ComboBoxItem>
+
+                </ComboBox>
+
+                <TextBlock Text="Hemisphere"
+                           Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,12">
+
+                    <ComboBoxItem>Left</ComboBoxItem>
+
+                    <ComboBoxItem>Right</ComboBoxItem>
+
+                </ComboBox>
+
+                <TextBlock Text="Trajectory"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"/>
+
+                <TextBlock Text="Depth (mm)"
+                           Foreground="White"/>
+
+                <TextBox Margin="0,5,0,12"
+                         Text="{Binding Depth}"/>
+
+                <TextBlock Text="MER Channel"
+                           Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,12"
+                          SelectedIndex="0">
+
+                    <ComboBoxItem>MER</ComboBoxItem>
+
+                </ComboBox>
+
+                <TextBlock Text="Ground"
+                           Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,12">
+
+                    <ComboBoxItem>GND 1</ComboBoxItem>
+
+                    <ComboBoxItem>GND 2</ComboBoxItem>
+
+                </ComboBox>
+
+                <TextBlock Text="Reference"
+                           Foreground="White"/>
+
+                <ComboBox Margin="0,5,0,20">
+
+                    <ComboBoxItem>REF 1</ComboBoxItem>
+
+                    <ComboBoxItem>REF 2</ComboBoxItem>
+
+                </ComboBox>
+
+                <Separator Margin="0,15"/>
+
+                <TextBlock
+                    Text="SIGNAL STATUS"
+                    FontSize="18"
+                    FontWeight="Bold"
+                    Foreground="White"/>
+
+                <TextBlock Margin="0,15,0,0"
+                           Text="Signal Quality"
+                           Foreground="White"/>
+
+                <ProgressBar
+                    Height="18"
+                    Value="90"/>
+
+                <TextBlock Margin="0,10,0,0"
+                           Text="Noise Level"
+                           Foreground="White"/>
+
+                <ProgressBar
+                    Height="18"
+                    Value="20"/>
+
+                <TextBlock Margin="0,10,0,0"
+                           Text="SNR"
+                           Foreground="White"/>
+
+                <ProgressBar
+                    Height="18"
+                    Value="80"/>
+
+                <TextBlock Margin="0,10,0,0"
+                           Text="Spike Rate"
+                           Foreground="White"/>
+
+                <ProgressBar
+                    Height="18"
+                    Value="70"/>
+
+                <Separator Margin="0,20"/>
+
+                <TextBlock
+                    Text="EVENT LOG"
+                    FontSize="18"
+                    FontWeight="Bold"
+                    Foreground="White"/>
+
+                <ListBox Height="170"
+                         Margin="0,10,0,0">
+
+                    <ListBoxItem>System Ready</ListBoxItem>
+
+                    <ListBoxItem>Waiting for ESP32...</ListBoxItem>
+
+                </ListBox>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+    </Border>
+
+</UserControl>

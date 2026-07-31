@@ -1,0 +1,88 @@
+﻿<UserControl x:Class="NeuroSignal_Studio.Controls.DBSPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border
+        Background="#2D2D30"
+        CornerRadius="8"
+        Padding="15">
+
+        <StackPanel>
+
+            <TextBlock
+                Text="DBS STIMULATION"
+                FontSize="20"
+                FontWeight="Bold"
+                Foreground="White"
+                Margin="0,0,0,20"/>
+
+            <TextBlock Text="Voltage (V)"
+                       Foreground="White"/>
+
+            <Slider
+                Minimum="0"
+                Maximum="10"
+                Value="{Binding StimulationVoltage}"
+                TickFrequency="0.1"/>
+
+            <TextBlock
+                Text="{Binding StimulationVoltage,StringFormat=F2}"
+                Foreground="Lime"
+                Margin="0,5,0,15"/>
+
+            <TextBlock
+                Text="Current (mA)"
+                Foreground="White"/>
+
+            <Slider
+                Minimum="0"
+                Maximum="10"
+                Value="{Binding StimulationCurrent}"/>
+
+            <TextBlock
+                Text="{Binding StimulationCurrent,StringFormat=F2}"
+                Foreground="Lime"
+                Margin="0,5,0,15"/>
+
+            <TextBlock
+                Text="Frequency (Hz)"
+                Foreground="White"/>
+
+            <Slider
+                Minimum="1"
+                Maximum="250"
+                Value="{Binding StimulationFrequency}"/>
+
+            <TextBlock
+                Text="{Binding StimulationFrequency}"
+                Foreground="Lime"
+                Margin="0,5,0,15"/>
+
+            <TextBlock
+                Text="Pulse Width (µs)"
+                Foreground="White"/>
+
+            <Slider
+                Minimum="20"
+                Maximum="500"
+                Value="{Binding PulseWidth}"/>
+
+            <TextBlock
+                Text="{Binding PulseWidth}"
+                Foreground="Lime"
+                Margin="0,5,0,20"/>
+
+            <Button
+                Height="40"
+                Content="START STIMULATION"/>
+
+            <Button
+                Margin="0,10,0,0"
+                Height="40"
+                Content="STOP"/>
+
+        </StackPanel>
+
+    </Border>
+
+</UserControl>

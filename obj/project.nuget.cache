@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "dgSpecHash": "7jG0fda4XDc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\controlzex\\4.4.0\\controlzex.4.4.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\flare.abstractions\\0.10.0\\flare.abstractions.0.10.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\flare.theme.materialdesign3.tokens\\0.10.0\\flare.theme.materialdesign3.tokens.0.10.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\harfbuzzsharp\\7.3.0.3\\harfbuzzsharp.7.3.0.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\harfbuzzsharp.nativeassets.linux\\7.3.0.3\\harfbuzzsharp.nativeassets.linux.7.3.0.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\7.3.0.3\\harfbuzzsharp.nativeassets.macos.7.3.0.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\harfbuzzsharp.nativeassets.win32\\7.3.0.3\\harfbuzzsharp.nativeassets.win32.7.3.0.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\jquery\\1.7.1\\jquery.1.7.1.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\jquery.validation\\1.9.0\\jquery.validation.1.9.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\mahapps.metro\\2.4.11\\mahapps.metro.2.4.11.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\materialdesigncolors\\5.3.2\\materialdesigncolors.5.3.2.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.29\\microsoft.aspnetcore.authorization.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.components\\8.0.29\\microsoft.aspnetcore.components.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\8.0.29\\microsoft.aspnetcore.components.analyzers.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.components.forms\\8.0.29\\microsoft.aspnetcore.components.forms.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.components.web\\8.0.29\\microsoft.aspnetcore.components.web.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.aspnetcore.metadata\\8.0.29\\microsoft.aspnetcore.metadata.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.jsinterop\\8.0.29\\microsoft.jsinterop.8.0.29.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.9\\microsoft.netcore.platforms.3.1.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.19\\microsoft.xaml.behaviors.wpf.1.1.19.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio\\2.3.0\\naudio.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.asio\\2.3.0\\naudio.asio.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.core\\2.3.0\\naudio.core.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.midi\\2.3.0\\naudio.midi.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.wasapi\\2.3.0\\naudio.wasapi.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.winforms\\2.3.0\\naudio.winforms.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\naudio.winmm\\2.3.0\\naudio.winmm.2.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\newtonsoft.json\\6.0.1\\newtonsoft.json.6.0.1.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk\\4.3.0\\opentk.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.compute\\4.3.0\\opentk.compute.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.core\\4.3.0\\opentk.core.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.glwpfcontrol\\4.2.3\\opentk.glwpfcontrol.4.2.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.graphics\\4.3.0\\opentk.graphics.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.input\\4.3.0\\opentk.input.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.mathematics\\4.3.0\\opentk.mathematics.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.openal\\4.3.0\\opentk.openal.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.redist.glfw\\3.3.0-pre20200830200122\\opentk.redist.glfw.3.3.0-pre20200830200122.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.windowing.common\\4.3.0\\opentk.windowing.common.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.windowing.desktop\\4.3.0\\opentk.windowing.desktop.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\opentk.windowing.graphicslibraryframework\\4.3.0\\opentk.windowing.graphicslibraryframework.4.3.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.android-arm.runtime.native.system.io.ports\\10.0.9\\runtime.android-arm.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.android-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.android-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.android-x64.runtime.native.system.io.ports\\10.0.9\\runtime.android-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.android-x86.runtime.native.system.io.ports\\10.0.9\\runtime.android-x86.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-arm.runtime.native.system.io.ports\\10.0.9\\runtime.linux-arm.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-bionic-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-bionic-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-bionic-x64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-bionic-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-musl-arm.runtime.native.system.io.ports\\10.0.9\\runtime.linux-musl-arm.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-musl-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-musl-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-musl-x64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-musl-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.linux-x64.runtime.native.system.io.ports\\10.0.9\\runtime.linux-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.maccatalyst-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.maccatalyst-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.maccatalyst-x64.runtime.native.system.io.ports\\10.0.9\\runtime.maccatalyst-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.native.system.io.ports\\10.0.9\\runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.osx-arm64.runtime.native.system.io.ports\\10.0.9\\runtime.osx-arm64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\runtime.osx-x64.runtime.native.system.io.ports\\10.0.9\\runtime.osx-x64.runtime.native.system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\scottplot\\5.0.54\\scottplot.5.0.54.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\scottplot.wpf\\5.0.54\\scottplot.wpf.5.0.54.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp\\2.88.9\\skiasharp.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.harfbuzz\\2.88.9\\skiasharp.harfbuzz.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.nativeassets.linux.nodependencies\\2.88.9\\skiasharp.nativeassets.linux.nodependencies.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.9\\skiasharp.nativeassets.macos.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.9\\skiasharp.nativeassets.win32.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.views.desktop.common\\2.88.9\\skiasharp.views.desktop.common.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\skiasharp.views.wpf\\2.88.9\\skiasharp.views.wpf.2.88.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.aspnet\\22.1.34\\syncfusion.aspnet.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.compression.base\\22.1.34\\syncfusion.compression.base.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.docio.aspnet\\22.1.34\\syncfusion.docio.aspnet.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.javascript\\22.1.34\\syncfusion.javascript.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.licensing\\22.1.34\\syncfusion.licensing.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.officechart.base\\22.1.34\\syncfusion.officechart.base.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.pdf.aspnet\\22.1.34\\syncfusion.pdf.aspnet.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.presentation.aspnet\\22.1.34\\syncfusion.presentation.aspnet.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.web.base\\22.1.34\\syncfusion.web.base.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\syncfusion.xlsio.aspnet\\22.1.34\\syncfusion.xlsio.aspnet.22.1.34.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\system.drawing.common\\4.7.3\\system.drawing.common.4.7.3.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\system.io.ports\\10.0.9\\system.io.ports.10.0.9.nupkg.sha512",
+    "C:\\Users\\MR.sabet\\.nuget\\packages\\system.text.json\\4.7.2\\system.text.json.4.7.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Syncfusion.Web.Base 22.1.34 depends on Newtonsoft.Json (>= 6.0.0) but Newtonsoft.Json 6.0.0 was not found. Newtonsoft.Json 6.0.1 was resolved instead.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Newtonsoft.Json 6.0.1' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.AspNet 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.AspNet",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.DocIO.AspNet 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.DocIO.AspNet",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.Pdf.AspNet 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.Pdf.AspNet",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.Presentation.AspNet 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.Presentation.AspNet",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.Web.Base 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.Web.Base",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Syncfusion.XlsIO.AspNet 22.1.34' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\MR.sabet\\source\\repos\\NeuroSignal Studio\\NeuroSignal Studio\\NeuroSignal Studio.csproj",
+      "libraryId": "Syncfusion.XlsIO.AspNet",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    }
+  ]
+}

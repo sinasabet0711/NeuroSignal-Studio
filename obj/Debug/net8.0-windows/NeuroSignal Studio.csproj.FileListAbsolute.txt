@@ -1,0 +1,131 @@
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.csproj.AssemblyReference.cache
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio_MarkupCompile.cache
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NeuroSignal Studio.exe
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NeuroSignal Studio.deps.json
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NeuroSignal Studio.runtimeconfig.json
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NeuroSignal Studio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NeuroSignal Studio.pdb
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\HarfBuzzSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Compute.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Core.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\GLWpfControl.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Graphics.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Input.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Mathematics.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.OpenAL.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Windowing.Common.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Windowing.Desktop.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\OpenTK.Windowing.GraphicsLibraryFramework.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\ScottPlot.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\ScottPlot.WPF.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\SkiaSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\SkiaSharp.HarfBuzz.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\SkiaSharp.Views.WPF.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libglfw.so.3.3
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libglfw.3.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x64\native\glfw3.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x86\native\glfw3.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.g.resources
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.AssemblyInfoInputs.cache
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.AssemblyInfo.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.csproj.CoreCompileInputs.cache
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSig.5E3610AC.Up2Date
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\refint\NeuroSignal Studio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.pdb
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio.genruntimeconfig.cache
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\ref\NeuroSignal Studio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\ImpedancePlot.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SignalPlot.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\TimerControl.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\FFTPlot.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\ImpedancePlot.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SignalPlot.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\TimerControl.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\NeuroSignal Studio_MarkupCompile.lref
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\FFTPlot.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\PatientPanel.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\AIControl.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\DBSPanel.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\PatientPanel.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\PSDPlot.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SimulationPanel.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SpectrogramPlot.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\StatusPanel.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\ToolbarControl.g.cs
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\AIControl.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\DBSPanel.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\PSDPlot.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SimulationPanel.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\SpectrogramPlot.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\StatusPanel.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\Controls\ToolbarControl.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.Asio.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.Core.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.Midi.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.Wasapi.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.WinForms.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\NAudio.WinMM.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Flare.Abstractions.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Flare.Theme.MaterialDesign3.Tokens.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.Forms.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.Web.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Metadata.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.JSInterop.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\obj\Debug\net8.0-windows\App.baml
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\ControlzEx.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\MahApps.Metro.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\MR.sabet\source\repos\NeuroSignal Studio\NeuroSignal Studio\bin\Debug\net8.0-windows\de\MahApps.Metro.resources.dll
